@@ -1,0 +1,156 @@
+.cart-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.cart-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.empty-cart {
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  transition: 0.3s ease;
+}
+
+.cart-item:hover {
+  background: #f1f1f1;
+}
+
+.item-info h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.item-info p {
+  margin: 5px 0 0;
+  color: #555;
+}
+
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-controls button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.item-controls button:hover {
+  background: #0056b3;
+}
+
+.item-controls span {
+  font-weight: 500;
+  min-width: 20px;
+  text-align: center;
+}
+
+.remove-btn {
+  background: #dc3545;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.buynow-btn {
+  background: #3b35dc;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.remove-btn:hover {
+  background: white;
+  color: #dc3545;
+}
+.buynow-btn:hover{
+  background-color:white ;
+  color: #0056b3;
+}
+
+.cart-total {
+  text-align: right;
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 20px;
+}
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* 🔥 IMAGE STYLING */
+.item-info img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;        /* prevents stretching */
+  border-radius: 12px;      /* smooth modern corners */
+  border: 1px solid #ddd;
+  padding: 5px;
+  background: #fff;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+/* 🔥 HOVER EFFECT */
+.item-info img:hover {
+  transform: scale(1.05);
+}
+
+/* OPTIONAL: text spacing */
+.item-info h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.item-info p {
+  margin: 5px 0;
+  color: #555;
+}

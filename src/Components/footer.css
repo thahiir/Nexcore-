@@ -1,0 +1,141 @@
+.footer {
+  background: #ffffff;
+  padding: 70px 8% 30px;
+  border-top: 1px solid #e5e5e5;
+}
+
+/* TOP AREA */
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 50px;
+}
+
+/* NEWSLETTER */
+
+.footer-newsletter h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.footer-newsletter p {
+  color: #555;
+  max-width: 420px;
+  margin-bottom: 25px;
+}
+
+.footer-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 0;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  background: transparent;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.footer-input:focus {
+  outline: none;
+  border-color: #e53935;
+}
+
+.footer-check {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #444;
+}
+
+.footer-btn {
+  padding: 12px 32px;
+  border-radius: 30px;
+  border: none;
+  background: #e53935;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.footer-btn:hover {
+  background:#ffffff;
+  color: rgb(219, 53, 69);
+}
+
+/* LINKS */
+
+.footer-links {
+  display: flex;
+  gap: 70px;
+}
+
+.footer-links h4 {
+  margin-bottom: 18px;
+  color: #111;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.footer-links li:hover {
+  color: #e53935;
+}
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.socials span {
+  margin-right: 20px;
+  cursor: pointer;
+  color: #555;
+}
+
+.socials span:hover {
+  color: #e53935;
+}
+
+.footer-bottom p {
+  color: #777;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .footer-top {
+    flex-direction: column;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

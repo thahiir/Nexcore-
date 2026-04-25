@@ -1,0 +1,54 @@
+.contact-container {
+  padding: 40px;
+  text-align: center;
+  /* background-image: url("/loginbg.jpg")
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; */
+}
+
+.contact-wrapper {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Info Section */
+.contact-info {
+  width: 300px;
+  text-align: left;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Form */
+.contact-form {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-form button {
+  padding: 10px;
+  border: none;
+  background: #e53935; /* Flipkart blue */
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: white;
+  color:#e53935 ;
+}

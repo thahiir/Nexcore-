@@ -1,0 +1,211 @@
+/* ===== NAVBAR BASE ===== */
+
+
+.navbar {
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  height:90px;
+}
+
+.nav-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  gap: 150px
+}
+
+/* ===== LOGO ===== */
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+}
+.highlight {
+  background: linear-gradient(135deg, #e53935, #e53935);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
+
+/* ===== NAV LINKS ===== */
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: 0.25s;
+}
+
+.nav-links a:hover {
+  color: #ee09095a;
+}
+
+/* ===== ACTION AREA ===== */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Search */
+
+.search {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-btn{
+  padding: 8px 12px;
+  border: none;
+  border-radius: 50%;
+  background-color: #e53935;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+
+.search-btn:hover{
+  background-color: white;
+  color: #e53935;
+}
+
+/* Icon button */
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #0000009e;
+}
+.icon-btn:hover{
+  color: #ff0000;
+}
+
+/* Buttons */
+
+.login-btn {
+  width: 100px;
+  border: none;
+  border-radius: 8px;
+  background-color:#e53935;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s; 
+
+}
+
+.login-btn:hover {
+  background:#f4f6fb;
+  color: rgb(219, 53, 69);
+}
+
+.theme-toggle{
+  padding:10px 18px;
+  border:none;
+  border-radius:25px;
+  font-size:14px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+
+/* Light Mode Button */
+body.light .theme-toggle{
+  background:#222;
+  color:white;
+}
+
+/* Dark Mode Button */
+body.dark .theme-toggle{
+  background:#f5f5f5;
+  color:#222;
+}
+
+.theme-toggle:hover{
+  transform:scale(1.05);
+}
+
+
+/* ===== MOBILE MENU ===== */
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Number Above the Cart */
+.cart-wrapper {
+  position: relative;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: rgba(110, 24, 24, 0.326);
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 70%;
+  padding: 3px 6px;
+  min-width: 18px;
+  text-align: center;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 900px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links,
+  .nav-actions {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 0;
+    display: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  }
+
+  .nav-links.active,
+  .nav-actions.active {
+    display: flex;
+  }
+
+  .search {
+    width: 40%;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "test@gmail.com",
+      "password": "123456"
+    },
+    {
+      "email": "thahirmuhammed726@gmail.com",
+      "password": "123456",
+      "id": "thdybyO_N8E"
+    },
+    {
+      "email": "test2@gmail.com",
+      "password": "123456",
+      "id": "jRQaRYevsBg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
